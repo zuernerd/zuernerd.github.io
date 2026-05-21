@@ -27,7 +27,7 @@ With these features the simulator should be able to analyze real firmware binari
 
 ## The Test Case: STM32F103 Read Memory Command
 
-To demonstrate these new capabilities, I vibe coded a re-implementation of the STM32F103 bootloader's [Read Memory command](https://www.st.com/resource/en/application_note/an3155-usart-protocol-used-in-the-stm32-bootloader-stmicroelectronics.pdf). This command is part of the chip's built-in DFU bootloader, which allows reading memory over UART—but only if Read Protection (RDP) is disabled.
+To demonstrate these new capabilities, I vibe coded a re-implementation of the STM32F103 bootloader's [Read Memory command](https://www.st.com/resource/en/application_note/an3155-usart-protocol-used-in-the-stm32-bootloader-stmicroelectronics.pdf). This command is part of the chip's built-in DFU bootloader, which allows reading memory over UART if Read Protection (RDP) is disabled.
 
 The security model is straightforward: if RDP is enabled in the flash option bytes, attempts to read flash memory should be rejected with a NACK (0x1F). If RDP is disabled, the bootloader sends an ACK (0x79) and returns the requested data.
 
