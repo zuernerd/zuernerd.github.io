@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="360" viewBox="0 0 1100 360" role="img" aria-labelledby="title description">
+  <title id="title">GBA-WSPR hardware overview</title>
+  <desc id="description">The flash cartridge supplies the WSPR program to the Game Boy Advance and contains an RTC connected through GPIO. The Game Boy Advance controls an Si5351 through link-port GPIO. The Si5351 output passes through an amplifier and low-pass filter to the antenna.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#444"/>
+    </marker>
+    <style>
+      .node { fill: #f7f7f7; stroke: #555; stroke-width: 2; }
+      .source { fill: #dcefdc; stroke: #356a3b; }
+      .clock { fill: #dceaf5; stroke: #315f7d; }
+      .cartridge { fill: #f7f7f7; stroke: #315f7d; stroke-width: 2; }
+      .cartridge-part { fill: #dceaf5; stroke: #7895a8; stroke-width: 1.5; }
+      .rf { fill: #f7e8ca; stroke: #856529; }
+      .line { fill: none; stroke: #444; stroke-width: 2; marker-end: url(#arrow); }
+      .bidirectional { marker-start: url(#arrow); }
+      .label { fill: #222; font: 18px sans-serif; text-anchor: middle; }
+      .detail { fill: #444; font: 15px sans-serif; text-anchor: middle; }
+    </style>
+  </defs>
+
+  <rect class="node source" x="35" y="130" width="190" height="80" rx="6"/>
+  <text class="label" x="130" y="178">Game Boy Advance</text>
+
+  <rect class="cartridge" x="315" y="15" width="250" height="150" rx="6"/>
+  <text class="label" x="440" y="44">Flash cartridge</text>
+  <rect class="cartridge-part" x="330" y="58" width="220" height="38" rx="4"/>
+  <text class="detail" x="440" y="82">WSPR program ROM</text>
+  <rect class="cartridge-part" x="330" y="108" width="220" height="38" rx="4"/>
+  <text class="detail" x="440" y="132">Seiko S-3511 RTC</text>
+
+  <rect class="node clock" x="335" y="225" width="210" height="90" rx="6"/>
+  <text class="label" x="440" y="263">Si5351</text>
+  <text class="detail" x="440" y="289">clock generator</text>
+
+  <rect class="node rf" x="635" y="225" width="145" height="90" rx="6"/>
+  <text class="label" x="707.5" y="263">Amplifier</text>
+  <text class="detail" x="707.5" y="289">2 W</text>
+
+  <rect class="node rf" x="830" y="225" width="145" height="90" rx="6"/>
+  <text class="label" x="902.5" y="263">Low-pass</text>
+  <text class="detail" x="902.5" y="289">filter</text>
+
+  <path class="line" d="M 330 77 C 275 77, 275 145, 225 145"/>
+  <text class="detail" x="270" y="70">Program</text>
+
+  <path class="line bidirectional" d="M 225 170 C 275 170, 280 127, 330 127"/>
+  <text class="detail" x="276" y="143">RTC GPIO</text>
+
+  <path class="line bidirectional" d="M 225 190 C 270 190, 280 270, 335 270"/>
+  <text class="detail" x="277" y="238">Link-port GPIO</text>
+  <text class="detail" x="277" y="258">software I2C</text>
+
+  <path class="line" d="M 545 270 H 635"/>
+  <text class="detail" x="590" y="255">RF output</text>
+
+  <path class="line" d="M 780 270 H 830"/>
+  <path class="line" d="M 975 270 H 1050"/>
+
+  <path d="M 1050 224 V 316 M 1062 238 V 302 M 1074 250 V 290" fill="none" stroke="#356a3b" stroke-width="3"/>
+  <text class="detail" x="1062" y="340">Antenna</text>
+</svg>
