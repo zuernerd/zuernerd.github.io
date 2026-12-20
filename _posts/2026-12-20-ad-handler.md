@@ -51,7 +51,7 @@ if mgr.has_ad():
   Your browser does not support embedded video. <a href="{{ '/assets/ad-handler-demo.mp4' | relative_url }}">Download the video.</a>
 </video>
 
-_<sub>Demo of ad-handler dismissing an ad. The ad shown is a simulated demo ad based on the behavior of real ads, since no real ads were served in the demo.</sub>_
+_<sub>Demo of ad-handler dismissing an ad. The ad shown is a simulated demo ad based on the behavior of real ads. I did not serve real ads in this demo.</sub>_
 
 ## Detection & Countermeasures
 
