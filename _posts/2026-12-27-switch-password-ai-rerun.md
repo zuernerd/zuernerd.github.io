@@ -28,7 +28,7 @@ I use OpenCode together with **DeepSeek V4.1 Flash 1214**. I chose this not only
 
 ## Running It Again with AI
 
-I gave it the following prompt to achieve the same goal as back then:
+I only gave it access to the firmware dump and nothing else. To achieve the same goal as back then, I used the following prompt:
 
 ```
 Use REA to reverse engineer this 8051 firmware of a router. Find out the password of the "Login Menu" on uart.
